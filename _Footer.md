@@ -1,0 +1,1 @@
+Bu program ile geometrik şekillerin çevre, alan ve hacimlerini hesaplayabilirsiniz.
